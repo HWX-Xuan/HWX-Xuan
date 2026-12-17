@@ -16,7 +16,7 @@
 
 | 项目 | 是什么 |
 | --- | --- |
-| [dsh-winxp](https://github.com/HWX-Xuan/dsh-winxp) | 面向 Windows XP / 2000 的原生 Win32 智能体 |
+| [dsh-retro](https://github.com/HWX-Xuan/dsh-retro) | 面向 Windows XP / 2000 的原生 Win32 智能体 |
 | [SeekWave-Chat](https://github.com/HWX-Xuan/SeekWave-Chat) | 把 DeepSeek 回答变成能动手玩的 Android 客户端 |
 | [cham](https://github.com/HWX-Xuan/cham) | Windows 一键切换时区与语言 |
 | [cham-android](https://github.com/HWX-Xuan/cham-android) | Android 一键切换时区与语言 |
